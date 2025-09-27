@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    :root {
+  --bg: #f4f6f8;
+  --card: #ffffff;
+  --muted: #666;
+  --accent: #0b84ff;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Segoe UI,Arial;
+  background:var(--bg);
+  color:#111;
+  min-height:100vh;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:18px 24px;
+  background:var(--card);
+  box-shadow:0 1px 4px rgba(0,0,0,0.06);
+}
+h1{margin:0;}
+.centered{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:calc(100vh - 0px);
+  padding:16px;
+}
+.card{
+  background:var(--card);
+  padding:22px;
+  border-radius:12px;
+  box-shadow:0 6px 20px rgba(10,10,10,0.08);
+  width:320px;
+  text-align:center;
+}
+input[type="password"]{
+  width:100%;
+  padding:10px 12px;
+  margin:12px 0;
+  border-radius:8px;
+  border:1px solid #ddd;
+}
+button{
+  padding:10px 14px;
+  border-radius:8px;
+  border:0;
+  background:var(--accent);
+  color:white;
+  cursor:pointer;
+  font-weight:600;
+}
+button.small{padding:6px 10px;font-size:13px}
+.muted{color:var(--muted);font-size:13px}
+main{padding:20px}
+ul{list-style:none;padding:0;margin:0}
+li{margin-bottom:12px}
+.pdf-card{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background:var(--card);
+  padding:12px;
+  border-radius:10px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.04);
+}
+.pdf-info .small{font-size:12px;color:var(--muted)}
+.btn{
+  text-decoration:none;
+  padding:8px 10px;
+  border-radius:8px;
+  border:1px solid #ddd;
+  background:transparent;
+  color:var(--accent);
+  font-weight:600;
+}
+footer{padding:12px;text-align:center;color:var(--muted)}
+
+</style>
+<body>
+ <center><h1>My IGNOU PDF Library</h1></center> 
+  <ul id="pdf-list"></ul>
+
+ <ul id="pdf-list">
+  <li>
+    <div class="pdf-card">
+      <div class="pdf-info">
+        <strong>Delhi 1</strong>
+        
+      </div>
+      <div>
+        <a class="btn" href="pdf/assigement front page/Delhi 1.pdf" download>Download</a>
+      </div>
+    </div>
+  </li>
+  <li>
+    <div class="pdf-card">
+      <div class="pdf-info">
+        <strong>Delhi 2</strong>
+        
+      </div>
+      <div>
+        <a class="btn" href="pdf/assigement front page/Delhi 2.pdf" download>Download</a>
+      </div>
+    </div>
+  </li>
+  <li>
+    <div class="pdf-card">
+      <div class="pdf-info">
+        <strong>Delhi 3</strong>
+        
+      </div>
+      <div>
+        <a class="btn" href="pdf/assigement front page/Delhi3.pdf" download>Download</a>
+      </div>
+    </div>
+  </li>
+</ul>
+
+</body>
+</html>
